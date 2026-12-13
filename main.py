@@ -1,5 +1,5 @@
 
-from calculations import calc
+from calculations import calc, mx
 
 
 def main():
@@ -7,6 +7,11 @@ def main():
     result = calc(numbers)
     print("Ожидаемое среднее: 20")
     print("Фактическое среднее:", result)
+
+    negative_numbers = [-10, -5, -20]
+    maximum = mx(negative_numbers)
+    print("Ожидаемый максимум: -5")
+    print("Фактический максимум:", maximum)
 
 
 if __name__ == "__main__":
