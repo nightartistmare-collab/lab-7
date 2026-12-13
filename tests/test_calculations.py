@@ -1,4 +1,6 @@
 
+import pytest
+
 from calculations import calculate_average, count_positive, find_max
 
 
@@ -8,6 +10,11 @@ def test_average_positive_numbers():
 
 def test_average_mixed_numbers():
     assert calculate_average([-2, 0, 5]) == 1
+
+
+def test_average_empty_list():
+    with pytest.raises(ValueError):
+        calculate_average([])
 
 
 def test_max_negative_numbers():
