@@ -1,4 +1,3 @@
-
 import pytest
 
 from calculations import calculate_average, count_positive, find_max
