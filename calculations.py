@@ -14,3 +14,11 @@ def find_max(numbers):
 
 def count_positive(numbers):
     return sum(1 for number in numbers if number > 0)
+
+
+def analyze_numbers(numbers):
+    """Возвращает минимум, максимум и среднее непустого списка чисел."""
+    if not numbers:
+        raise ValueError("Список чисел пуст")
+
+    return min(numbers), find_max(numbers), calculate_average(numbers)
